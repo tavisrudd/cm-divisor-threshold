@@ -1,0 +1,13 @@
+{
+  "schema": "cm-divisor-threshold-evidence-v1",
+  "evidence": {
+    "sextic-power-replay": {
+      "role": "The fast replay checks field/profile assertions against all tables, recomputes the surface and fourfold controls and independently certifies the seventh-cyclotomic application by graded matching ranks. Full replay regenerates the sextic tables, including divided-square and graph tests.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "./verification/check.sh --fast",
+        "./verification/check.sh --full"
+      ]
+    }
+  }
+}
