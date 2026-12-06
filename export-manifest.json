@@ -1,5 +1,5 @@
 {
-  "content_sha256": "40cfb40e268c03e7be1fb469c861847c7fe0422c483dfa2a48d25a5118428866",
+  "content_sha256": "c4db24ae81c8f2a39eb729d03f5b41411ee84f6ad0a29185c73af711486531f5",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,35 +44,35 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "11ae29912368cd9abdacf1e394fe45638066c6e2844c137b24bf5df38d9ff722",
+      "sha256": "edba4faccbcd3e959cea664b874e343a2a2e2227ecfe368385f84efc4cfea1e7",
       "source_blob": null
     },
     {
-      "bytes": 3413,
+      "bytes": 3944,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "96bce13cf9e6ff23ad790f0847d7aa701b6ff9c5f51744facf1420a171d804d4",
-      "source_blob": "ceae61800c420eab38b81204f13fd74f007a7e2d"
+      "sha256": "9a8fb733b908fe58fddb44a261fdfb027a636049f530d6da0e60361d37910b05",
+      "source_blob": "5ea008f7828147da9ee20282bc98f10e4ebc7bf1"
     },
     {
-      "bytes": 122293,
+      "bytes": 122611,
       "mode": "100644",
       "path": "cm_divisor_threshold.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "2fcafdfd230085608cd49d9eaf19e21b77d23468051d9b83c06dcb7a9cd2a2b3",
-      "source_blob": "e2eacc1c34db198ed917ad8918972593dddb00fd"
+      "sha256": "fdb1a014518c920a226c79b73c710daf71fbbe888073854f5b9b0ae77e94619a",
+      "source_blob": "7a43fca679602101f3cdd3d64843130a517ea3ca"
     },
     {
-      "bytes": 3018,
+      "bytes": 3341,
       "mode": "100644",
       "path": "cm_divisor_threshold.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "72b69e33000a6ec62996f09d0d958ab1788abef9dd64b183d94c06eeec38859b",
-      "source_blob": "dbea81251fcb30dba32a22ee8ecd9bc70c86c9f8"
+      "sha256": "2056136acb3f49d397e7f6fcc2b373f43c72a53d0750c751927aad007c763c09",
+      "source_blob": "fbfc369eaebb7fb517597757a6003cf1b0ec2cc5"
     },
     {
       "bytes": 567,
